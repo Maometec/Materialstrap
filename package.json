@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/Maometec/Materialstrap/issues"
   },
-  "homepage": "https://github.com/Maometec/Materialstrap#readme"
+  "homepage": "https://github.com/Maometec/Materialstrap#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
 }
