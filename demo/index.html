@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Materialstrap Demo</title>
+   <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+   <link rel="stylesheet" href="../src/materialstrap.css">
+</head>
+
+<body class="d-flex flex-column h-100">
+   <header>
+      <nav id="navbar" class="navbar navbar-expand-lg bg-white shadow-sm">
+         <div class="container-fluid gap-3">
+            <button class="navbar-toggler p-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-expanded="false" aria-label="Toggle navigation">
+               <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand fw-bolder shadow-none mx-auto" href="#">Brand</a>
+            <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+               <div class="offcanvas-header">
+                  <h5 class="offcanvas-title fw-bolder" id="offcanvasNavbarLabel">Brand</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+               </div>
+               <div class="offcanvas-body">
+                  <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                     <li class="nav-item">
+                        <a class="nav-link text-decoration-none active" aria-current="page" href="#">Home</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link text-decoration-none" href="#">About</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link text-decoration-none" href="#">Contact</a>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </nav>
+      <div>
+         <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+            <symbol id="house-door-fill" viewBox="0 0 16 16">
+               <path d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5z"></path>
+            </symbol>
+         </svg>
+         <nav aria-label="breadcrumb container-fluid">
+            <ol class="breadcrumb p-3 bg-body-tertiary rounded-3">
+               <li class="breadcrumb-item"> <a class="link-body-emphasis" href="#">
+                     <svg class="bi" width="16" height="16" aria-hidden="true">
+                        <use xlink:href="#house-door-fill"></use>
+                     </svg> <span class="visually-hidden">Home</span> </a> </li>
+               <li class="breadcrumb-item"> <a class="link-body-emphasis" href="#">Library</a> </li>
+               <li class="breadcrumb-item active" aria-current="page">Data</li>
+            </ol>
+         </nav>
+      </div>
+   </header>
+   <main class="container-fluid mt-3">
+      <div class="row mb-4">
+         <div class="col-sm-12 col-lg-6">
+            <h5>Pill Tabs</h5>
+            <ul class="nav nav-pills nav-fill" role="tablist">
+               <li class="nav-item" role="presentation">
+                  <button class="nav-link active" id="home-pill" data-bs-toggle="tab" data-bs-target="#home-pill-pane" type="button" role="tab" aria-controls="home-pill-pane" aria-selected="true">Home</button>
+               </li>
+               <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="profile-pill" data-bs-toggle="tab" data-bs-target="#profile-pill-pane" type="button" role="tab" aria-controls="profile-pill-pane" aria-selected="false">Profile</button>
+               </li>
+               <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="contact-pill" data-bs-toggle="tab" data-bs-target="#contact-pill-pane" type="button" role="tab" aria-controls="contact-tab-pane" aria-selected="false">Contact</button>
+               </li>
+               <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="disabled-pill" data-bs-toggle="tab" data-bs-target="#disabled-pill-pane" type="button" role="tab" aria-controls="disabled-pill-pane" aria-selected="false" disabled>Disabled</button>
+               </li>
+            </ul>
+            <div class="tab-content p-1">
+               <div class="tab-pane fade show active" id="home-pill-pane" role="tabpanel" aria-labelledby="home-pill" tabindex="0">1</div>
+               <div class="tab-pane fade" id="profile-pill-pane" role="tabpanel" aria-labelledby="profile-pill" tabindex="0">2</div>
+               <div class="tab-pane fade" id="contact-pill-pane" role="tabpanel" aria-labelledby="contact-pill" tabindex="0">3</div>
+               <div class="tab-pane fade" id="disabled-pill-pane" role="tabpanel" aria-labelledby="disabled-pill" tabindex="0">0</div>
+            </div>
+         </div>
+         <div class="col-sm-12 col-lg-6">
+            <h5>Underline Tabs</h5>
+            <ul class="nav nav-underline nav-fill" role="tablist">
+               <li class="nav-item" role="presentation">
+                  <button class="nav-link active" id="home-underline" data-bs-toggle="tab" data-bs-target="#home-underline-pane" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true">Home</button>
+               </li>
+               <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="profile-underline" data-bs-toggle="tab" data-bs-target="#profile-underline-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false">Profile</button>
+               </li>
+               <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="contact-underline" data-bs-toggle="tab" data-bs-target="#contact-underline-pane" type="button" role="tab" aria-controls="contact-tab-pane" aria-selected="false">Contact</button>
+               </li>
+               <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="disabled-underline" data-bs-toggle="tab" data-bs-target="#disabled-underline-pane" type="button" role="tab" aria-controls="disabled-tab-pane" aria-selected="false" disabled>Disabled</button>
+               </li>
+            </ul>
+            <div class="tab-content p-1">
+               <div class="tab-pane fade show active" id="home-underline-pane" role="tabpanel" aria-labelledby="home-underline" tabindex="0">1</div>
+               <div class="tab-pane fade" id="profile-underline-pane" role="tabpanel" aria-labelledby="profile-underline" tabindex="0">2</div>
+               <div class="tab-pane fade" id="contact-underline-pane" role="tabpanel" aria-labelledby="contact-underline" tabindex="0">3</div>
+               <div class="tab-pane fade" id="disabled-underline-pane" role="tabpanel" aria-labelledby="disabled-underline" tabindex="0">0</div>
+            </div>
+         </div>
+      </div>
+      <div class="row mb-4">
+         <div class="col-sm-12 col-md-6">
+            <h5>Flat Buttons</h5>
+            <div class="mb-3">
+               <button type="button" class="btn btn-primary">Primary</button>
+               <button type="button" class="btn btn-secondary">Secondary</button>
+               <button type="button" class="btn btn-dark">Dark</button>
+               <button type="button" class="btn btn-light">Light</button>
+            </div>
+            <div class="mb-3">
+               <button type="button" class="btn btn-info">Info</button>
+               <button type="button" class="btn btn-success">Success</button>
+               <button type="button" class="btn btn-warning">Warning</button>
+               <button type="button" class="btn btn-danger">Danger</button>
+            </div>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <h5>Raised Buttons</h5>
+            <div class="mb-3">
+               <button type="button" class="btn btn-primary shadow-sm">Primary</button>
+               <button type="button" class="btn btn-secondary shadow-sm">Secondary</button>
+               <button type="button" class="btn btn-dark shadow-sm">Dark</button>
+               <button type="button" class="btn btn-light shadow-sm">Light</button>
+            </div>
+            <div class="mb-3">
+               <button type="button" class="btn btn-info shadow-sm">Info</button>
+               <button type="button" class="btn btn-success shadow-sm">Success</button>
+               <button type="button" class="btn btn-warning shadow-sm">Warning</button>
+               <button type="button" class="btn btn-danger shadow-sm">Danger</button>
+            </div>
+         </div>
+      </div>
+      <div class="row mb-4">
+         <div class="col-sm-12 col-md-6">
+            <h5>Outlined Buttons</h5>
+            <div class="mb-3">
+               <button type="button" class="btn btn-outline-primary">Primary</button>
+               <button type="button" class="btn btn-outline-secondary">Secondary</button>
+               <button type="button" class="btn btn-outline-dark">Dark</button>
+               <button type="button" class="btn btn-outline-light">Light</button>
+            </div>
+            <div class="mb-3">
+               <button type="button" class="btn btn-outline-info">Info</button>
+               <button type="button" class="btn btn-outline-success">Success</button>
+               <button type="button" class="btn btn-outline-warning">Warning</button>
+               <button type="button" class="btn btn-outline-danger">Danger</button>
+            </div>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <h5>Text Buttons</h5>
+            <div class="mb-3">
+               <button type="button" class="btn btn-outline-primary border-0">Primary</button>
+               <button type="button" class="btn btn-outline-secondary border-0">Secondary</button>
+               <button type="button" class="btn btn-outline-dark border-0">Dark</button>
+               <button type="button" class="btn btn-outline-light border-0">Light</button>
+            </div>
+            <div class="mb-3">
+               <button type="button" class="btn btn-outline-info border-0">Info</button>
+               <button type="button" class="btn btn-outline-success border-0">Success</button>
+               <button type="button" class="btn btn-outline-warning border-0">Warning</button>
+               <button type="button" class="btn btn-outline-danger border-0">Danger</button>
+            </div>
+         </div>
+      </div>
+      <div class="row mb-4">
+         <div class="col-sm-12 col-md-6">
+            <h5>Outlined Fields with floating labels</h5>
+            <form action="">
+               <div class="form-floating mb-3">
+                  <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                  <label for="floatingInput">Email address</label>
+               </div>
+               <div class="form-floating mb-3">
+                  <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                  <label for="floatingPassword">Password</label>
+               </div>
+               <div class="form-floating mb-3">
+                  <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" style="height: 100px"></textarea>
+                  <label for="floatingTextarea2">Comments</label>
+               </div>
+            </form>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <h5>Underlined Fields with floating labels</h5>
+            <form action="">
+               <div class="form-floating mb-3">
+                  <input type="email" class="form-control form-underline" id="floatingInput" placeholder="name@example.com">
+                  <label for="floatingInput">Email address</label>
+               </div>
+               <div class="form-floating mb-3">
+                  <input type="password" class="form-control form-underline" id="floatingPassword" placeholder="Password">
+                  <label for="floatingPassword">Password</label>
+               </div>
+               <div class="form-floating mb-3">
+                  <textarea class="form-control form-underline" placeholder="Leave a comment here" id="floatingTextarea2" style="height: 100px"></textarea>
+                  <label for="floatingTextarea2">Comments</label>
+               </div>
+            </form>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <h5>Outlined Form Controls</h5>
+            <form action="">
+               <div class="mb-3">
+                  <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+               </div>
+               <div class="mb-3">
+                  <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+                  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+               </div>
+            </form>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <h5>Underlined Form Controls</h5>
+            <form action="">
+               <div class="mb-3">
+                  <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                  <input type="email" class="form-control form-underline" id="exampleFormControlInput1" placeholder="name@example.com">
+               </div>
+               <div class="mb-3">
+                  <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+                  <textarea class="form-control form-underline" id="exampleFormControlTextarea1" rows="3"></textarea>
+               </div>
+            </form>
+         </div>
+      </div>
+      <div class="row mb-4">
+         <div class="col-sm-12 col-md-6">
+            <h5>Outlined Select</h5>
+            <form action="">
+               <select class="form-select outline mb-3" id="select2" aria-label="Default select example">
+                  <option selected>Open this select menu</option>
+                  <option value="1">One</option>
+                  <option value="2">Two</option>
+                  <option value="3">Three</option>
+               </select>
+            </form>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <h5>Underlined Select</h5>
+            <form action="">
+               <select class="form-select form-underline mb-3" id="select1" aria-label="Default select example">
+                  <option selected>Open this select menu</option>
+                  <option value="1">One</option>
+                  <option value="2">Two</option>
+                  <option value="3">Three</option>
+               </select>
+            </form>
+         </div>
+      </div>
+      <div class="row mb-4">
+         <div class="col-sm-12 col-md-6">
+            <h5>Checks</h5>
+            <div class="form-check">
+               <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+               <label class="form-check-label" for="checkDefault">
+                  Default checkbox
+               </label>
+            </div>
+            <div class="form-check">
+               <input class="form-check-input" type="checkbox" value="" id="checkChecked" checked>
+               <label class="form-check-label" for="checkChecked">
+                  Checked checkbox
+               </label>
+            </div>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <h5>Radios</h5>
+            <div class="form-check">
+               <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+               <label class="form-check-label" for="radioDefault1">
+                  Default radio
+               </label>
+            </div>
+            <div class="form-check">
+               <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2" checked>
+               <label class="form-check-label" for="radioDefault2">
+                  Default checked radio
+               </label>
+            </div>
+         </div>
+      </div>
+      <div class="row mb-4">
+         <div class="col-sm-12 col-md-6">
+            <h5>switches</h5>
+            <div class="form-check form-switch">
+               <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault">
+               <label class="form-check-label" for="switchCheckDefault">Default switch checkbox input</label>
+            </div>
+            <div class="form-check form-switch">
+               <input class="form-check-input" type="checkbox" role="switch" id="switchCheckChecked" checked>
+               <label class="form-check-label" for="switchCheckChecked">Checked switch checkbox input</label>
+            </div>
+            <div class="form-check form-switch">
+               <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDisabled" disabled>
+               <label class="form-check-label" for="switchCheckDisabled">Disabled switch checkbox input</label>
+            </div>
+            <div class="form-check form-switch">
+               <input class="form-check-input" type="checkbox" role="switch" id="switchCheckCheckedDisabled" checked disabled>
+               <label class="form-check-label" for="switchCheckCheckedDisabled">Disabled checked switch checkbox input</label>
+            </div>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <h5>Ranges</h5>
+            <label for="range1" class="form-label">Example range</label>
+            <input type="range" class="form-range" id="range1">
+         </div>
+      </div>
+      <div class="row mb-4">
+         <div class="col-sm-12 col-md-6">
+            <h5>List</h5>
+            <ul class="list-group">
+               <li class="list-group-item active" aria-current="true">An active item</li>
+               <li class="list-group-item">A second item</li>
+               <li class="list-group-item">A third item</li>
+            </ul>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <h5>Accordion</h5>
+            <div class="accordion accordion-flush" id="accordionExample">
+               <div class="accordion-item">
+                  <h2 class="accordion-header">
+                     <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Accordion Item #1
+                     </button>
+                  </h2>
+                  <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                     <div class="accordion-body">
+                        <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                     </div>
+                  </div>
+               </div>
+               <div class="accordion-item">
+                  <h2 class="accordion-header">
+                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Accordion Item #2
+                     </button>
+                  </h2>
+                  <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                     <div class="accordion-body">
+                        <strong>This is the second item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                     </div>
+                  </div>
+               </div>
+               <div class="accordion-item">
+                  <h2 class="accordion-header">
+                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Accordion Item #3
+                     </button>
+                  </h2>
+                  <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                     <div class="accordion-body">
+                        <strong>This is the third item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div>
+         <h5>Cards</h5>
+         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mb-4">
+            <div class="col">
+               <div class="card text-bg-primary mb-3">
+                  <div class="card-header">Header</div>
+                  <div class="card-body">
+                     <h5 class="card-title">Primary card title</h5>
+                     <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card text-bg-secondary mb-3">
+                  <div class="card-header">Header</div>
+                  <div class="card-body">
+                     <h5 class="card-title">Secondary card title</h5>
+                     <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card text-bg-info mb-3">
+                  <div class="card-header">Header</div>
+                  <div class="card-body">
+                     <h5 class="card-title">Info card title</h5>
+                     <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card text-bg-success mb-3">
+                  <div class="card-header">Header</div>
+                  <div class="card-body">
+                     <h5 class="card-title">Success card title</h5>
+                     <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card text-bg-warning mb-3">
+                  <div class="card-header">Header</div>
+                  <div class="card-body">
+                     <h5 class="card-title">Warning card title</h5>
+                     <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card text-bg-danger mb-3">
+                  <div class="card-header">Header</div>
+                  <div class="card-body">
+                     <h5 class="card-title">Danger card title</h5>
+                     <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card text-bg-light mb-3">
+                  <div class="card-header">Header</div>
+                  <div class="card-body">
+                     <h5 class="card-title">Light card title</h5>
+                     <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card text-bg-dark mb-3">
+                  <div class="card-header">Header</div>
+                  <div class="card-body">
+                     <h5 class="card-title">Dark card title</h5>
+                     <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="row mb-4">
+         <h5>Alerts</h5>
+         <div class="col-sm-12 col-md-6">
+            <div class="alert alert-primary" role="alert">
+               <strong>Primary Alert:</strong> check it out!
+            </div>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <div class="alert alert-secondary" role="alert">
+               <strong>Secondary Alert:</strong> check it out!
+            </div>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <div class="alert alert-info" role="alert">
+               <strong>Info Alert:</strong> check it out!
+            </div>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <div class="alert alert-success" role="alert">
+               <strong>Success Alert:</strong> check it out!
+            </div>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <div class="alert alert-warning" role="alert">
+               <strong>Warning Alert:</strong> check it out!
+            </div>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <div class="alert alert-danger" role="alert">
+               <strong>Danger Alert:</strong> check it out!
+            </div>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <div class="alert alert-dark" role="alert">
+               <strong>Dark Alert:</strong> check it out!
+            </div>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <div class="alert alert-light" role="alert">
+               <strong>Light Alert:</strong> check it out!
+            </div>
+         </div>
+      </div>
+      <div class="row mb-4">
+         <h5>Tables</h5>
+         <div class="col-sm-12 col-md-6">
+            <table class="table table-primary table-striped table-hover">
+               <thead>
+                  <tr>
+                     <th scope="col">#</th>
+                     <th scope="col">First</th>
+                     <th scope="col">Last</th>
+                     <th scope="col">Handle</th>
+                  </tr>
+               </thead>
+               <tbody>
+                  <tr class="table-active">
+                     <th scope="row">1</th>
+                     <td>Mark</td>
+                     <td>Otto</td>
+                     <td>@mdo</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">2</th>
+                     <td>Jacob</td>
+                     <td>Thornton</td>
+                     <td>@fat</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">3</th>
+                     <td>John</td>
+                     <td>Doe</td>
+                     <td>@social</td>
+                  </tr>
+               </tbody>
+            </table>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <table class="table table-secondary table-striped table-hover">
+               <thead>
+                  <tr>
+                     <th scope="col">#</th>
+                     <th scope="col">First</th>
+                     <th scope="col">Last</th>
+                     <th scope="col">Handle</th>
+                  </tr>
+               </thead>
+               <tbody>
+                  <tr class="table-active">
+                     <th scope="row">1</th>
+                     <td>Mark</td>
+                     <td>Otto</td>
+                     <td>@mdo</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">2</th>
+                     <td>Jacob</td>
+                     <td>Thornton</td>
+                     <td>@fat</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">3</th>
+                     <td>John</td>
+                     <td>Doe</td>
+                     <td>@social</td>
+                  </tr>
+               </tbody>
+            </table>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <table class="table table-info table-striped table-hover">
+               <thead>
+                  <tr>
+                     <th scope="col">#</th>
+                     <th scope="col">First</th>
+                     <th scope="col">Last</th>
+                     <th scope="col">Handle</th>
+                  </tr>
+               </thead>
+               <tbody>
+                  <tr class="table-active">
+                     <th scope="row">1</th>
+                     <td>Mark</td>
+                     <td>Otto</td>
+                     <td>@mdo</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">2</th>
+                     <td>Jacob</td>
+                     <td>Thornton</td>
+                     <td>@fat</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">3</th>
+                     <td>John</td>
+                     <td>Doe</td>
+                     <td>@social</td>
+                  </tr>
+               </tbody>
+            </table>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <table class="table table-success table-striped table-hover">
+               <thead>
+                  <tr>
+                     <th scope="col">#</th>
+                     <th scope="col">First</th>
+                     <th scope="col">Last</th>
+                     <th scope="col">Handle</th>
+                  </tr>
+               </thead>
+               <tbody>
+                  <tr class="table-active">
+                     <th scope="row">1</th>
+                     <td>Mark</td>
+                     <td>Otto</td>
+                     <td>@mdo</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">2</th>
+                     <td>Jacob</td>
+                     <td>Thornton</td>
+                     <td>@fat</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">3</th>
+                     <td>John</td>
+                     <td>Doe</td>
+                     <td>@social</td>
+                  </tr>
+               </tbody>
+            </table>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <table class="table table-warning table-striped table-hover">
+               <thead>
+                  <tr>
+                     <th scope="col">#</th>
+                     <th scope="col">First</th>
+                     <th scope="col">Last</th>
+                     <th scope="col">Handle</th>
+                  </tr>
+               </thead>
+               <tbody>
+                  <tr class="table-active">
+                     <th scope="row">1</th>
+                     <td>Mark</td>
+                     <td>Otto</td>
+                     <td>@mdo</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">2</th>
+                     <td>Jacob</td>
+                     <td>Thornton</td>
+                     <td>@fat</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">3</th>
+                     <td>John</td>
+                     <td>Doe</td>
+                     <td>@social</td>
+                  </tr>
+               </tbody>
+            </table>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <table class="table table-danger table-striped table-hover">
+               <thead>
+                  <tr>
+                     <th scope="col">#</th>
+                     <th scope="col">First</th>
+                     <th scope="col">Last</th>
+                     <th scope="col">Handle</th>
+                  </tr>
+               </thead>
+               <tbody>
+                  <tr class="table-active">
+                     <th scope="row">1</th>
+                     <td>Mark</td>
+                     <td>Otto</td>
+                     <td>@mdo</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">2</th>
+                     <td>Jacob</td>
+                     <td>Thornton</td>
+                     <td>@fat</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">3</th>
+                     <td>John</td>
+                     <td>Doe</td>
+                     <td>@social</td>
+                  </tr>
+               </tbody>
+            </table>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <table class="table table-light table-striped table-hover">
+               <thead>
+                  <tr>
+                     <th scope="col">#</th>
+                     <th scope="col">First</th>
+                     <th scope="col">Last</th>
+                     <th scope="col">Handle</th>
+                  </tr>
+               </thead>
+               <tbody>
+                  <tr class="table-active">
+                     <th scope="row">1</th>
+                     <td>Mark</td>
+                     <td>Otto</td>
+                     <td>@mdo</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">2</th>
+                     <td>Jacob</td>
+                     <td>Thornton</td>
+                     <td>@fat</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">3</th>
+                     <td>John</td>
+                     <td>Doe</td>
+                     <td>@social</td>
+                  </tr>
+               </tbody>
+            </table>
+         </div>
+         <div class="col-sm-12 col-md-6">
+            <table class="table table-hover">
+               <thead>
+                  <tr>
+                     <th scope="col">#</th>
+                     <th scope="col">First</th>
+                     <th scope="col">Last</th>
+                     <th scope="col">Handle</th>
+                  </tr>
+               </thead>
+               <tbody>
+                  <tr>
+                     <th scope="row">1</th>
+                     <td>Mark</td>
+                     <td>Otto</td>
+                     <td>@mdo</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">2</th>
+                     <td>Jacob</td>
+                     <td>Thornton</td>
+                     <td>@fat</td>
+                  </tr>
+                  <tr>
+                     <th scope="row">3</th>
+                     <td>John</td>
+                     <td>Doe</td>
+                     <td>@social</td>
+                  </tr>
+               </tbody>
+            </table>
+         </div>
+      </div>
+      <div class="w-100">
+         <nav aria-label="Page navigation">
+            <ul class="pagination justify-content-center">
+               <li class="page-item">
+                  <a class="page-link" href="#" aria-label="Previous">
+                     <span aria-hidden="true">&laquo;</span>
+                  </a>
+               </li>
+               <li class="page-item"><a class="page-link" href="#">1</a></li>
+               <li class="page-item"><a class="page-link active" href="#">2</a></li>
+               <li class="page-item"><a class="page-link" href="#">3</a></li>
+               <li class="page-item">
+                  <a class="page-link" href="#" aria-label="Next">
+                     <span aria-hidden="true">&raquo;</span>
+                  </a>
+               </li>
+            </ul>
+         </nav>
+      </div>
+   </main>
+   <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
